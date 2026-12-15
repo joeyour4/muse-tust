@@ -1,0 +1,555 @@
+{
+ "version": 1,
+ "note": "素質級距定版（2026-12-15 使用者指定級距 100普通人/150/200/300/400/550/750/1000）：六維逐級稱號、特殊加成（被動）、質變能力。判定幕後依級距差給質的壓制/加成，浮動判定不寫死公式，故事只寫感受與結果、禁止vs數字對照。適用老日/隊友/敵對輪迴者/NPC強者同一表。跨級時主神公告+身體變化描寫，面板顯示當前稱號、下一級距門檻與質變預覽。屬性兌換規則不變（每回每項+30上限、150以上階梯價）。",
+ "bands": [
+  {
+   "threshold": 0,
+   "label": "衰弱"
+  },
+  {
+   "threshold": 50,
+   "label": "虛弱"
+  },
+  {
+   "threshold": 80,
+   "label": "亞健康"
+  },
+  {
+   "threshold": 100,
+   "label": "普通人"
+  },
+  {
+   "threshold": 150,
+   "label": "超常"
+  },
+  {
+   "threshold": 200,
+   "label": "非人"
+  },
+  {
+   "threshold": 300,
+   "label": "質變"
+  },
+  {
+   "threshold": 400,
+   "label": "超凡"
+  },
+  {
+   "threshold": 550,
+   "label": "領主級"
+  },
+  {
+   "threshold": 750,
+   "label": "君王級"
+  },
+  {
+   "threshold": 1000,
+   "label": "神話級"
+  }
+ ],
+ "stats": {
+  "intelligence": {
+   "label": "智力",
+   "tiers": [
+    {
+     "threshold": 0,
+     "band": "衰弱",
+     "title": "思維衰竭",
+     "passive": "學習與記憶明顯受損，複雜指令容易出錯",
+     "qualitative": "無"
+    },
+    {
+     "threshold": 50,
+     "band": "虛弱",
+     "title": "遲鈍",
+     "passive": "反應慢半拍，解謎與布局判定劣勢",
+     "qualitative": "無"
+    },
+    {
+     "threshold": 80,
+     "band": "亞健康",
+     "title": "平庸",
+     "passive": "日常無礙，突發狀況容易慌亂",
+     "qualitative": "無"
+    },
+    {
+     "threshold": 100,
+     "band": "普通人",
+     "title": "普通人",
+     "passive": "正常成年人的學習、記憶與判斷",
+     "qualitative": "無"
+    },
+    {
+     "threshold": 150,
+     "band": "超常",
+     "title": "聰慧",
+     "passive": "學習速度與記憶力明顯勝常人，線索不易遺漏",
+     "qualitative": "過目不忘雛形：看過的文字、路線、面孔短時間內清晰回想"
+    },
+    {
+     "threshold": 200,
+     "band": "非人",
+     "title": "天才",
+     "passive": "推演速度遠超常人，能從碎片資訊拼出全貌",
+     "qualitative": "戰術推演：戰鬥中預讀敵人下一步、布局時多算一層"
+    },
+    {
+     "threshold": 300,
+     "band": "質變",
+     "title": "智者",
+     "passive": "思維多線並行，複雜局勢一眼看穿關鍵",
+     "qualitative": "多線推演：同時追蹤多個目標/威脅並給出最優解，陷阱與埋伏難以瞞過"
+    },
+    {
+     "threshold": 400,
+     "band": "超凡",
+     "title": "謀主",
+     "passive": "謀略近妖，敵方布局常被反過來利用",
+     "qualitative": "預判：提前數步看穿陰謀與戰局走向，隊伍決策判定大幅加成"
+    },
+    {
+     "threshold": 550,
+     "band": "領主級",
+     "title": "智腦",
+     "passive": "記憶與運算近乎機械，知識吸收以倍計",
+     "qualitative": "思維宮殿：海量資訊分類儲存隨取隨用，學習新技能/語言極快"
+    },
+    {
+     "threshold": 750,
+     "band": "君王級",
+     "title": "近神智者",
+     "passive": "理解力觸及世界底層規律",
+     "qualitative": "法則理解雛形：能看懂高階功法/科技原理，破解封印與機關如拆玩具"
+    },
+    {
+     "threshold": 1000,
+     "band": "神話級",
+     "title": "全知雛形",
+     "passive": "思維近乎全知，凡事皆有答案",
+     "qualitative": "全知推演：僅憑蛛絲馬跡還原事件全貌，預測未來走向"
+    }
+   ]
+  },
+  "spirit": {
+   "label": "精神力",
+   "tiers": [
+    {
+     "threshold": 0,
+     "band": "衰弱",
+     "title": "精神渙散",
+     "passive": "意志薄弱，易受恐懼與精神攻擊影響",
+     "qualitative": "無"
+    },
+    {
+     "threshold": 50,
+     "band": "虛弱",
+     "title": "脆弱",
+     "passive": "抗壓差，幻術/威壓判定大幅劣勢",
+     "qualitative": "無"
+    },
+    {
+     "threshold": 80,
+     "band": "亞健康",
+     "title": "平凡",
+     "passive": "意志普通，長時間高壓易崩潰",
+     "qualitative": "無"
+    },
+    {
+     "threshold": 100,
+     "band": "普通人",
+     "title": "普通人",
+     "passive": "正常意志與專注",
+     "qualitative": "無"
+    },
+    {
+     "threshold": 150,
+     "band": "超常",
+     "title": "堅韌",
+     "passive": "意志堅定，恐懼與疼痛不易動搖行動",
+     "qualitative": "精神抗性：幻術、威壓、精神衝擊效果減弱"
+    },
+    {
+     "threshold": 200,
+     "band": "非人",
+     "title": "凝神",
+     "passive": "專注如刀，精神負荷上限與回復提升",
+     "qualitative": "精神外放雛形：感知周圍敵意與殺氣，念力類能力增幅"
+    },
+    {
+     "threshold": 300,
+     "band": "質變",
+     "title": "精神外放",
+     "passive": "精神力可離體感知，負荷回復加快",
+     "qualitative": "精神掃描：隔牆感知生命與危險；念力強度與持續時間質變"
+    },
+    {
+     "threshold": 400,
+     "band": "超凡",
+     "title": "念力實質化",
+     "passive": "精神力凝如實質，攻防一體",
+     "qualitative": "精神護盾常駐雛形：自動抵擋精神攻擊與部分物理衝擊"
+    },
+    {
+     "threshold": 550,
+     "band": "領主級",
+     "title": "精神領域",
+     "passive": "意志成域，範圍內敵人受壓制",
+     "qualitative": "精神領域：展開後低階敵人行動遲緩、心生畏懼，隊友意志加成"
+    },
+    {
+     "threshold": 750,
+     "band": "君王級",
+     "title": "精神君王",
+     "passive": "靈魂堅韌無比，奪舍與詛咒難以撼動",
+     "qualitative": "靈魂壁壘：免疫多數精神控制，威壓可令低階生物臣服"
+    },
+    {
+     "threshold": 1000,
+     "band": "神話級",
+     "title": "靈魂不滅雛形",
+     "passive": "靈魂近乎不滅，肉身毀滅仍存一線",
+     "qualitative": "靈魂出竅雛形：短時間靈魂離體偵查/附身，死亡判定多一次機會"
+    }
+   ]
+  },
+  "vitality": {
+   "label": "細胞活力",
+   "tiers": [
+    {
+     "threshold": 0,
+     "band": "衰弱",
+     "title": "病弱",
+     "passive": "體弱多病，傷勢惡化快",
+     "qualitative": "無"
+    },
+    {
+     "threshold": 50,
+     "band": "虛弱",
+     "title": "虛弱",
+     "passive": "耐力差，失血與疲勞恢復慢",
+     "qualitative": "無"
+    },
+    {
+     "threshold": 80,
+     "band": "亞健康",
+     "title": "亞健康",
+     "passive": "體力普通偏下，熬夜即垮",
+     "qualitative": "無"
+    },
+    {
+     "threshold": 100,
+     "band": "普通人",
+     "title": "普通人",
+     "passive": "正常健康與恢復力",
+     "qualitative": "無"
+    },
+    {
+     "threshold": 150,
+     "band": "超常",
+     "title": "精力充沛",
+     "passive": "耐力與恢復明顯勝常人，輕傷自癒加速",
+     "qualitative": "快速止血：傷口自動收縮止血，不易失血休克"
+    },
+    {
+     "threshold": 200,
+     "band": "非人",
+     "title": "生機旺盛",
+     "passive": "戰鬥中持續回血，疲勞累積大幅減緩",
+     "qualitative": "傷口加速癒合：皮肉傷肉眼可見收口，骨折恢復以天計"
+    },
+    {
+     "threshold": 300,
+     "band": "質變",
+     "title": "再生質變",
+     "passive": "生命力如泉湧，重傷不死",
+     "qualitative": "再生：內臟損傷可自行修復，斷指/小面積缺損緩慢再生"
+    },
+    {
+     "threshold": 400,
+     "band": "超凡",
+     "title": "不死雛形",
+     "passive": "只要不被瞬殺，幾乎都能爬起來",
+     "qualitative": "斷肢再生：斷臂斷腿數日內重生，致命傷留一線生機"
+    },
+    {
+     "threshold": 550,
+     "band": "領主級",
+     "title": "生命領主",
+     "passive": "壽命與生機遠超凡人，衰老極緩",
+     "qualitative": "近乎不死之身：心臟受創亦可再生，毒素與疾病難以致命"
+    },
+    {
+     "threshold": 750,
+     "band": "君王級",
+     "title": "不滅君王",
+     "passive": "血肉活性驚人，殘軀亦能復原",
+     "qualitative": "滴血重生雛形：只要保留部分血肉與意識即可緩慢重塑身軀"
+    },
+    {
+     "threshold": 1000,
+     "band": "神話級",
+     "title": "不滅體",
+     "passive": "生命形態質變，死亡概念淡薄",
+     "qualitative": "不滅體：肉身毀滅後可憑血肉碎片重生，壽命近乎無限"
+    }
+   ]
+  },
+  "reaction": {
+   "label": "神經反應速度",
+   "tiers": [
+    {
+     "threshold": 0,
+     "band": "衰弱",
+     "title": "遲緩",
+     "passive": "動作慢，突襲幾乎必中",
+     "qualitative": "無"
+    },
+    {
+     "threshold": 50,
+     "band": "虛弱",
+     "title": "笨拙",
+     "passive": "閃避判定劣勢",
+     "qualitative": "無"
+    },
+    {
+     "threshold": 80,
+     "band": "亞健康",
+     "title": "平凡",
+     "passive": "反應普通偏下",
+     "qualitative": "無"
+    },
+    {
+     "threshold": 100,
+     "band": "普通人",
+     "title": "普通人",
+     "passive": "正常反應速度",
+     "qualitative": "無"
+    },
+    {
+     "threshold": 150,
+     "band": "超常",
+     "title": "敏銳",
+     "passive": "反應勝常人，偷襲不易得手",
+     "qualitative": "動態視覺：高速移動物體看得清軌跡，槍口指向能預判"
+    },
+    {
+     "threshold": 200,
+     "band": "非人",
+     "title": "疾風",
+     "passive": "身法如風，近戰閃避大幅加成",
+     "qualitative": "子彈時間雛形：危急瞬間主觀時間拉長，閃避子彈與陷阱"
+    },
+    {
+     "threshold": 300,
+     "band": "質變",
+     "title": "預判者",
+     "passive": "敵人起手便知落點",
+     "qualitative": "預判閃避：攻擊未至身已動，同級距以下攻擊難以命中"
+    },
+    {
+     "threshold": 400,
+     "band": "超凡",
+     "title": "音速反應",
+     "passive": "反應逼近音速，殘影連連",
+     "qualitative": "殘影步：短距離爆發留下殘影，圍攻難以鎖定"
+    },
+    {
+     "threshold": 550,
+     "band": "領主級",
+     "title": "雷霆神經",
+     "passive": "神經傳導如電，思維與動作同步",
+     "qualitative": "時間感拉長：戰鬥中主觀時間數倍放慢，從容應對圍攻"
+    },
+    {
+     "threshold": 750,
+     "band": "君王級",
+     "title": "君王反應",
+     "passive": "凡人攻擊在其眼中如慢動作",
+     "qualitative": "近光速思維雛形：光速以下攻擊皆可反應，偷襲概念消失"
+    },
+    {
+     "threshold": 1000,
+     "band": "神話級",
+     "title": "神話反應",
+     "passive": "反應觸及因果層面",
+     "qualitative": "因果感知雛形：危險發生前先有預感，近乎絕對閃避"
+    }
+   ]
+  },
+  "muscle": {
+   "label": "肌肉組織強度",
+   "tiers": [
+    {
+     "threshold": 0,
+     "band": "衰弱",
+     "title": "瘦弱",
+     "passive": "力量明顯弱於常人",
+     "qualitative": "無"
+    },
+    {
+     "threshold": 50,
+     "band": "虛弱",
+     "title": "單薄",
+     "passive": "負重與搏鬥判定劣勢",
+     "qualitative": "無"
+    },
+    {
+     "threshold": 80,
+     "band": "亞健康",
+     "title": "平凡",
+     "passive": "力量普通偏下",
+     "qualitative": "無"
+    },
+    {
+     "threshold": 100,
+     "band": "普通人",
+     "title": "普通人",
+     "passive": "正常成年人力氣",
+     "qualitative": "無"
+    },
+    {
+     "threshold": 150,
+     "band": "超常",
+     "title": "運動員",
+     "passive": "力量與爆發勝常人，徒手可制服壯漢",
+     "qualitative": "爆發力：短時間力量倍增，跳躍攀爬如猿"
+    },
+    {
+     "threshold": 200,
+     "band": "非人",
+     "title": "非人力氣",
+     "passive": "舉重若輕，尋常束縛困不住",
+     "qualitative": "徒手破牆：磚牆鐵門一拳破開，可掀翻小車"
+    },
+    {
+     "threshold": 300,
+     "band": "質變",
+     "title": "撕鋼之力",
+     "passive": "鋼鐵在其手中如泥",
+     "qualitative": "撕裂鋼鐵：徒手撕開裝甲與鐵鏈，投擲重物如炮彈"
+    },
+    {
+     "threshold": 400,
+     "band": "超凡",
+     "title": "拆樓之力",
+     "passive": "一拳之威可撼建築",
+     "qualitative": "崩山拳：拳風可傷人，地面塌陷，載具一擊報廢"
+    },
+    {
+     "threshold": 550,
+     "band": "領主級",
+     "title": "領主之軀",
+     "passive": "肉身即是武器，尋常槍彈難傷",
+     "qualitative": "金剛之軀雛形：皮膚肌肉硬抗步槍彈，力量可搬動坦克"
+    },
+    {
+     "threshold": 750,
+     "band": "君王級",
+     "title": "君王之力",
+     "passive": "舉手投足山崩地裂",
+     "qualitative": "搬山之力：可撼動小山、改道河流，肉身硬抗炮彈"
+    },
+    {
+     "threshold": 1000,
+     "band": "神話級",
+     "title": "星辰之力雛形",
+     "passive": "力量觸及神話層次",
+     "qualitative": "摘星雛形：一拳可碎隕石，肉身橫渡虛空短距離"
+    }
+   ]
+  },
+  "immunity": {
+   "label": "免疫力強度",
+   "tiers": [
+    {
+     "threshold": 0,
+     "band": "衰弱",
+     "title": "易病",
+     "passive": "稍有風寒即倒，感染風險高",
+     "qualitative": "無"
+    },
+    {
+     "threshold": 50,
+     "band": "虛弱",
+     "title": "體弱",
+     "passive": "毒素與疾病判定劣勢",
+     "qualitative": "無"
+    },
+    {
+     "threshold": 80,
+     "band": "亞健康",
+     "title": "亞健康",
+     "passive": "抵抗力普通偏下",
+     "qualitative": "無"
+    },
+    {
+     "threshold": 100,
+     "band": "普通人",
+     "title": "普通人",
+     "passive": "正常免疫系統",
+     "qualitative": "無"
+    },
+    {
+     "threshold": 150,
+     "band": "超常",
+     "title": "強健",
+     "passive": "小病不侵，傷口不易感染",
+     "qualitative": "抗病體質：尋常病毒細菌難以入侵，中毒症狀減輕"
+    },
+    {
+     "threshold": 200,
+     "band": "非人",
+     "title": "百毒不侵雛形",
+     "passive": "多數毒素自動分解",
+     "qualitative": "解毒體質：蛇毒、麻醉、迷藥效果大幅削弱，病毒感染可自癒"
+    },
+    {
+     "threshold": 300,
+     "band": "質變",
+     "title": "自適應免疫",
+     "passive": "免疫系統能學習並反制入侵者",
+     "qualitative": "抗體自適應：感染過的病毒/毒素產生永久抗體，同類攻擊無效"
+    },
+    {
+     "threshold": 400,
+     "band": "超凡",
+     "title": "萬毒不侵",
+     "passive": "毒素與輻射皆難傷身",
+     "qualitative": "毒素免疫：劇毒如飲水，輻射與生化武器效果大減"
+    },
+    {
+     "threshold": 550,
+     "band": "領主級",
+     "title": "領主抗性",
+     "passive": "詛咒與異種能量侵蝕大幅減弱",
+     "qualitative": "法則抗性雛形：詛咒、腐蝕、靈魂侵蝕判定大幅加成"
+    },
+    {
+     "threshold": 750,
+     "band": "君王級",
+     "title": "君王抗性",
+     "passive": "百邪不侵，異種血統排斥極低",
+     "qualitative": "萬法不侵雛形：多數負面狀態直接免疫，血統融合排斥大減（但融合成功仍僅老日一人）"
+    },
+    {
+     "threshold": 1000,
+     "band": "神話級",
+     "title": "不朽之軀",
+     "passive": "肉身不受外邪侵蝕",
+     "qualitative": "不朽抗性：毒、病、詛咒、輻射、法則侵蝕近乎全免疫"
+    }
+   ]
+  }
+ },
+ "synergy": [
+  "智力+精神雙150+：推演與感知互補，布局與念力判定再加成",
+  "活力+免疫雙200+：生機與抗毒互補，感染類副本近乎主場",
+  "反應+肌肉雙200+：速度與力量合一，近戰壓制同級距對手",
+  "精神200+且有念力類血統：念力強度/負荷上限質變，精神負荷回復加快",
+  "活力300+且有再生類血統：再生速度與上限大幅提升，失控代價相對減輕",
+  "任一維達400+：該維氣息外放，低級距生物/NPC本能畏懼（威壓雛形）",
+  "任一維達750+：稱號在輪迴者圈流傳，敵對隊伍會針對性布局"
+ ],
+ "judgment": "級距差判定（幕後浮動）：同級距看數值與發揮；差一級距高者明顯佔優、低者需靠技巧/道具/血統剋制扳回；差兩級距以上形成質的壓制（低者攻擊難命中/難破防/意志被壓），除非有針對性手段；差三級距以上近乎碾壓，故事須給預警與逃生機會不突襲秒殺。combatPower 納入級距質變加權（每維級距指數加成），面板小隊戰力同步。",
+ "enemyGen": "敵對輪迴者/NPC強者生成：依副本星級與隊伍實力落在合理級距（多數維100-200、專長維可達300、隊長級專長400封頂常規），並帶該級距質變能力；生成時面板/感應可察覺其專長維氣息。永遠單血統規則不變。"
+}
